@@ -2,9 +2,9 @@
 <info xmlns:xsi= "http://www.w3.org/2001/XMLSchema-instance"
       xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
     <id>openhab</id>
-    <name>Openhab Viewer</name>
-    <summary>Renders sitemaps of an Openhab instance.</summary>
-    <description>This app renders the available sitemaps of an Openhab server instance. This allows you to display values from your smart home in Nextcloud.</description>
+    <name>openHAB Viewer</name>
+    <summary>Renders sitemaps of an openHAB instance.</summary>
+    <description>This app renders the available sitemaps of an openHAB server instance. This allows you to display values from your smart home in Nextcloud.</description>
     <version>0.17.0</version>
     <licence>agpl</licence>
     <author>Marcus Nitzschke</author>
@@ -19,7 +19,7 @@
     </dependencies>
     <navigations>
         <navigation>
-            <name>Openhab</name>
+            <name>openHAB</name>
             <route>openhab.page.index</route>
         </navigation>
     </navigations>
