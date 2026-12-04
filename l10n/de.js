@@ -8,7 +8,7 @@ OC.L10N.register(
     "Could not fetch sitemaps" : "Sitemaps konnten nicht abgerufen werden.",
     "Failed to load settings" : "Einstellungen konnten nicht geladen werden",
     "Select a sitemap" : "Eine Sitemap auswählen",
-    "No sitemaps found. Check your config or create a sitemap." : "Keine Sitemaps gefunden. Überprüfe deine Konfiguration oder erstelle  eine Sitemap.",
+    "No sitemaps found. Check your config or create a sitemap." : "Keine Sitemaps gefunden. Überprüfe deine Konfiguration oder erstelle eine Sitemap.",
     "Failed to save settings" : "Einstellungen konnten nicht gespeichert werden",
     "Server settings" : "Servereinstellungen",
     "Custom" : "Benutzerdefiniert",
