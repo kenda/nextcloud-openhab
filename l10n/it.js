@@ -1,7 +1,6 @@
 OC.L10N.register(
     "openhab",
     {
-    "Openhab" : "Openhab",
     "Failed to load settings" : "Caricamento impostazioni non riuscito",
     "Failed to save settings" : "Salvataggio impostazioni non riuscito",
     "Server settings" : "Impostazioni server",

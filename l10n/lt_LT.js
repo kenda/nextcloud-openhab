@@ -1,10 +1,6 @@
 OC.L10N.register(
     "openhab",
     {
-    "Openhab Viewer" : "„Openhab“ peržiūros programa",
-    "Openhab" : "„Openhab“",
-    "Renders sitemaps of an Openhab instance." : "Sukuria „Openhab“ egzemplioriaus svetainių žemėlapius.",
-    "This app renders the available sitemaps of an Openhab server instance. This allows you to display values from your smart home in Nextcloud." : "Ši programėlė pateikia galimus „Openhab“ serverio egzemplioriaus svetainių žemėlapius. Tai leidžia jums rodyti savo išmaniųjų namų duomenis „Nextcloud“ aplinkoje.",
     "Could not fetch sitemaps" : "Nepavyko atsisiųsti svetainių žemėlapių",
     "Failed to load settings" : "Nepavyko įkelti nustatymų",
     "Select a sitemap" : "Pasirinkite svetainės žemėlapį",

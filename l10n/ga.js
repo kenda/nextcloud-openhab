@@ -1,10 +1,6 @@
 OC.L10N.register(
     "openhab",
     {
-    "Openhab Viewer" : "Amharcóir Openhab",
-    "Openhab" : "Oscailt",
-    "Renders sitemaps of an Openhab instance." : "Rindreáil léarscáileanna suímh de chás Openhab.",
-    "This app renders the available sitemaps of an Openhab server instance. This allows you to display values from your smart home in Nextcloud." : "Déanann an aip seo na léarscáileanna suímh atá ar fáil de chás freastalaí Openhab a sholáthar. Ligeann sé seo duit luachanna ó do theach cliste a thaispeáint i Nextcloud.",
     "Could not fetch sitemaps" : "Níorbh fhéidir léarscáileanna suímh a fháil",
     "Failed to load settings" : "Theip ar lódáil na socruithe",
     "Select a sitemap" : "Roghnaigh léarscáil an láithreáin",

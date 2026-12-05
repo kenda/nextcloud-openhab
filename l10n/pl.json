@@ -1,8 +1,4 @@
 { "translations": {
-    "Openhab Viewer" : "Przeglądarka Openhab",
-    "Openhab" : "Openhab",
-    "Renders sitemaps of an Openhab instance." : "Renderuje mapy witryn instancji Openhab.",
-    "This app renders the available sitemaps of an Openhab server instance. This allows you to display values from your smart home in Nextcloud." : "aplikacja ta renderuje dostępne mapy witryn instancji serwera Openhab. Dzięki temu możesz wyświetlać wartości z inteligentnego domu w Nextcloud.",
     "Could not fetch sitemaps" : "Nie można pobrać map witryn",
     "Failed to load settings" : "Nie udało się wczytać ustawień",
     "Select a sitemap" : "Wybierz mapę witryny",

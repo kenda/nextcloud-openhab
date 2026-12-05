@@ -1,10 +1,6 @@
 OC.L10N.register(
     "openhab",
     {
-    "Openhab Viewer" : "OpenHAB-katselin",
-    "Openhab" : "OpenHAB",
-    "Renders sitemaps of an Openhab instance." : "Näyttää openHAB-instanssin sitemap-sivustokartat.",
-    "This app renders the available sitemaps of an Openhab server instance. This allows you to display values from your smart home in Nextcloud." : "Tämä sovellus näyttää openHAB-palvelimen tarjoamat sivustokartat. Voit katsella älykotisi erilaisia arvoja Nextcloudissa.",
     "Could not fetch sitemaps" : "Sivustokarttoja ei voitu noutaa",
     "Failed to load settings" : "Asetusten lataaminen epäonnistui",
     "Select a sitemap" : "Valitse sivustokartta",

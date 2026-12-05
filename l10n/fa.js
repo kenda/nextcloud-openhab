@@ -1,10 +1,6 @@
 OC.L10N.register(
     "openhab",
     {
-    "Openhab Viewer" : "نمایشگر اپن‌هاب  ",
-    "Openhab" : "اپن‌هاب  ",
-    "Renders sitemaps of an Openhab instance." : "نقشه‌های سایت یک نمونه اپن‌هاب را نمایش می‌دهد.  ",
-    "This app renders the available sitemaps of an Openhab server instance. This allows you to display values from your smart home in Nextcloud." : "این برنامه نقشه‌های سایت موجود در یک سرور اپن‌هاب را نمایش می‌دهد. این امکان را به شما می‌دهد تا مقادیر خانه هوشمند خود را در نکست‌کلود مشاهده کنید.  ",
     "Could not fetch sitemaps" : "امکان دریافت نقشه‌های سایت وجود ندارد  ",
     "Failed to load settings" : "بارگذاری تنظیمات ناموفق بود  ",
     "Select a sitemap" : "یک نقشه سایت انتخاب کنید  ",

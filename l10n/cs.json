@@ -1,8 +1,4 @@
 { "translations": {
-    "Openhab Viewer" : "Prohlížeč pro Openhab",
-    "Openhab" : "Openhab",
-    "Renders sitemaps of an Openhab instance." : "Vykresluje mapy lokalit z instance Openhab.",
-    "This app renders the available sitemaps of an Openhab server instance. This allows you to display values from your smart home in Nextcloud." : "Tato aplikace vykresluje dostupné mapy lokalit z instance Openhab serveru. Tím umožňuje zobrazovat hodnoty z chytré domácnosti v Nextcloud.",
     "Could not fetch sitemaps" : "Nedaří se získat mapy lokalit",
     "Failed to load settings" : "Nepodařilo se načíst nastavení",
     "Select a sitemap" : "Vyberte mapu lokality",

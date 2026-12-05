@@ -1,10 +1,6 @@
 OC.L10N.register(
     "openhab",
     {
-    "Openhab Viewer" : "Openhab megjelenítő",
-    "Openhab" : "Openhab",
-    "Renders sitemaps of an Openhab instance." : "Megjeleníti az Openhab-példányok helyszíntérképeit.",
-    "This app renders the available sitemaps of an Openhab server instance. This allows you to display values from your smart home in Nextcloud." : "Ez az alkalmazás megjeleníti az Openhab-kiszolgálópéldányon elérhető helyszíntérképeket. Ez lehetővé teszi, hogy értékeket jelenítsen meg az okosotthonáról a Nextcloudban.",
     "Could not fetch sitemaps" : "Nem sikerült a helyszíntérképek lekérése",
     "Failed to load settings" : "A beállítások betöltése sikertelen",
     "Select a sitemap" : "Válasszon helyszíntérképet",

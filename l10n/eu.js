@@ -1,8 +1,6 @@
 OC.L10N.register(
     "openhab",
     {
-    "Openhab Viewer" : "Openhab ikustailea",
-    "Openhab" : "Openhab",
     "Could not fetch sitemaps" : "Ezin izan dira sitemapak eskuratu",
     "Failed to load settings" : "Ezarpenak kargatzeak huts egin du",
     "Select a sitemap" : "Aukeratu sitemap bat",

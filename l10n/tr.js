@@ -1,10 +1,6 @@
 OC.L10N.register(
     "openhab",
     {
-    "Openhab Viewer" : "Openhab görüntüleyici",
-    "Openhab" : "Openhab",
-    "Renders sitemaps of an Openhab instance." : "Bir Openhab kopyasının site haritalarını oluşturur.",
-    "This app renders the available sitemaps of an Openhab server instance. This allows you to display values from your smart home in Nextcloud." : "Bu uygulama, bir Openhab sunucu kopyasında var olan site haritalarını oluşturur. Bu uygulama ile, Nextcloud üzerindeki akıllı evinizin değerlerini görüntüleyebilirsiniz.",
     "Could not fetch sitemaps" : "Site haritaları alınamadı",
     "Failed to load settings" : "Ayarlar yüklenemedi",
     "Select a sitemap" : "Bir site haritası seçin",

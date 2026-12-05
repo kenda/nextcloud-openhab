@@ -1,8 +1,4 @@
 { "translations": {
-    "Openhab Viewer" : "Openhab Viewer",
-    "Openhab" : "Openhab",
-    "Renders sitemaps of an Openhab instance." : "Afișează sitemap-urile unei instanțe Openhab.",
-    "This app renders the available sitemaps of an Openhab server instance. This allows you to display values from your smart home in Nextcloud." : "Această aplicație afișează sitemap-urile disponibile ale unei instanțe de server Openhab. Astfel poți afișa în Nextcloud valori din casa ta inteligentă.",
     "Could not fetch sitemaps" : "Sitemap-urile nu au putut fi preluate",
     "Failed to load settings" : "Setările nu au putut fi încărcate",
     "Select a sitemap" : "Selectează un sitemap",

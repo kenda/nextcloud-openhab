@@ -1,8 +1,4 @@
 { "translations": {
-    "Openhab Viewer" : "عارض \"أوبن هاب\" Openhab Viewer",
-    "Openhab" : "\"أوبن هاب\" Openhab Viewer",
-    "Renders sitemaps of an Openhab instance." : "يعرض خريطة موقع خادوم Openhab.",
-    "This app renders the available sitemaps of an Openhab server instance. This allows you to display values from your smart home in Nextcloud." : "هذا التطبيق يعرض الخرائط المتاحة لخادوم \"أوبن هاب\" Openhab. و هذا يُمكّنك من عرض قيم من منزلك الذكي في نكست كلاود.",
     "Could not fetch sitemaps" : "لم يُمكن استجلاب خرائط مواقع",
     "Failed to load settings" : "فشل في تحميل الإعدادات",
     "Select a sitemap" : "اختر خريطة موقع",

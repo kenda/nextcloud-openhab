@@ -1,10 +1,6 @@
 OC.L10N.register(
     "openhab",
     {
-    "Openhab Viewer" : "Просмотр openHAB",
-    "Openhab" : "openHAB",
-    "Renders sitemaps of an Openhab instance." : "Показ карт сайта (sitemap) сервера openHAB.",
-    "This app renders the available sitemaps of an Openhab server instance. This allows you to display values from your smart home in Nextcloud." : "Это приложение показывает доступные карты сайта сервера openHAB, поэтому значения из вашего умного дома можно просматривать прямо в Nextcloud.",
     "Could not fetch sitemaps" : "Не удалось получить карты сайта",
     "Failed to load settings" : "Не удалось загрузить параметры",
     "Select a sitemap" : "Выберите карту сайта",

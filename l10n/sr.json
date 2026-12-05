@@ -1,8 +1,4 @@
 { "translations": {
-    "Openhab Viewer" : "ОпенХаб прегледач",
-    "Openhab" : "ОпенХаб",
-    "Renders sitemaps of an Openhab instance." : "Исцртава мапу ОпенХаб инстанце",
-    "This app renders the available sitemaps of an Openhab server instance. This allows you to display values from your smart home in Nextcloud." : "Ова апликација приказује доступне мапе места на инстанци Openhab сервера. Ово вам омогућава да у Nextcloud прикажете вредности из вашег паметног дома.",
     "Could not fetch sitemaps" : "Не могу да се добаве мапе места",
     "Failed to load settings" : "Грешка у дохватању поставки",
     "Select a sitemap" : "Изаберите мапу места",

@@ -1,8 +1,4 @@
 { "translations": {
-    "Openhab Viewer" : "Openhab Viewer",
-    "Openhab" : "Openhab",
-    "Renders sitemaps of an Openhab instance." : "Gjengir nettstedskart for en Openhab-forekomst.",
-    "This app renders the available sitemaps of an Openhab server instance. This allows you to display values from your smart home in Nextcloud." : "Denne appen gjengir de tilgjengelige nettstedkartene for en Openhab-serverforekomst. Dette lar deg vise verdier fra ditt smarthus i Nextcloud.",
     "Could not fetch sitemaps" : "Kunne ikke hente nettstedskart",
     "Failed to load settings" : "Klarte ikke å laste inn innstillinger",
     "Select a sitemap" : "Velg et nettstedskart",
