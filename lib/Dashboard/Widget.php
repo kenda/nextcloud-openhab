@@ -38,7 +38,7 @@ class Widget implements IWidget
      */
     public function getTitle(): string
     {
-        return 'Openhab Viewer';
+        return 'openHAB Viewer';
     }
 
     /**
