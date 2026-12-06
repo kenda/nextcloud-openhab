@@ -1,4 +1,8 @@
 { "translations": {
+    "openHAB Viewer" : "Просмотр openHAB",
+    "openHAB" : "openHAB",
+    "Renders sitemaps of an openHAB instance." : "Показывает карты интерфейса (sitemap) сервера openHAB.",
+    "This app renders the available sitemaps of an openHAB server instance. This allows you to display values from your smart home in Nextcloud." : "Приложение показывает доступные карты интерфейса (sitemap) сервера openHAB. Так значения из вашего умного дома можно выводить в Nextcloud.",
     "Could not fetch sitemaps" : "Не удалось получить карты сайта",
     "Failed to load settings" : "Не удалось загрузить параметры",
     "Select a sitemap" : "Выберите карту сайта",

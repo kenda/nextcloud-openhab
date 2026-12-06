@@ -1,6 +1,10 @@
 OC.L10N.register(
     "openhab",
     {
+    "openHAB Viewer" : "Visionneuse openHAB",
+    "openHAB" : "openHAB",
+    "Renders sitemaps of an openHAB instance." : "Affiche les plans d'une instance openHAB.",
+    "This app renders the available sitemaps of an openHAB server instance. This allows you to display values from your smart home in Nextcloud." : "Cette application affiche les plans disponibles d'une instance openHAB serveur. Ceci permet l'affichage de l'état de votre domotique dans Nextcloud.",
     "Could not fetch sitemaps" : "Impossible de récupérer les plans",
     "Failed to load settings" : "Échec du chargement des paramètres",
     "Select a sitemap" : "Sélectionnez un plan",
