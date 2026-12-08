@@ -1,6 +1,10 @@
 OC.L10N.register(
     "openhab",
     {
+    "openHAB Viewer" : "openHAB 檢視程式",
+    "openHAB" : "openHAB",
+    "Renders sitemaps of an openHAB instance." : "呈現 openHAB 站台的網站地圖。",
+    "This app renders the available sitemaps of an openHAB server instance. This allows you to display values from your smart home in Nextcloud." : "此應用程式呈現 openHAB 伺服器站台的可用網站地圖。這讓您可以在 Nextcloud 中顯示智慧型家居的值。",
     "Could not fetch sitemaps" : "無法擷取站點地圖",
     "Failed to load settings" : "設定載入失敗",
     "Select a sitemap" : "選取站點地圖",
