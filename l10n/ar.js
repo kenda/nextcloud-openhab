@@ -1,6 +1,8 @@
 OC.L10N.register(
     "openhab",
     {
+    "openHAB Viewer" : "openHAB Viewer",
+    "openHAB" : "openHAB",
     "Could not fetch sitemaps" : "لم يُمكن استجلاب خرائط مواقع",
     "Failed to load settings" : "فشل في تحميل الإعدادات",
     "Select a sitemap" : "اختر خريطة موقع",
