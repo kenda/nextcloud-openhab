@@ -3,6 +3,8 @@ OC.L10N.register(
     {
     "openHAB Viewer" : "openHAB Viewer",
     "openHAB" : "openHAB",
+    "Renders sitemaps of an openHAB instance." : "يعرض خرائط المواقع لنسخة openHAB.",
+    "This app renders the available sitemaps of an openHAB server instance. This allows you to display values from your smart home in Nextcloud." : "يعرض هذا التطبيق خرائط المواقع المتاحة لنسخة خادم openHAB. يتيح لك هذا عرض قيم منزلك الذكي في Nextcloud.",
     "Could not fetch sitemaps" : "لم يُمكن استجلاب خرائط مواقع",
     "Failed to load settings" : "فشل في تحميل الإعدادات",
     "Select a sitemap" : "اختر خريطة موقع",
