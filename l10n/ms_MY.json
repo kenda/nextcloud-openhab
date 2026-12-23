@@ -1,5 +1,7 @@
 { "translations": {
+    "Custom" : "Tersuai",
     "Username" : "Nama pengguna",
-    "Password" : "Kata laluan"
+    "Password" : "Kata laluan",
+    "Additional settings" : "Tetapan tambahan"
 },"pluralForm" :"nplurals=1; plural=0;"
 }
