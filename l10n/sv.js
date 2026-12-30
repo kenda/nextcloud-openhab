@@ -12,7 +12,7 @@ OC.L10N.register(
     "Failed to save settings" : "Det gick inte att spara inställningarna",
     "Server settings" : "Serverinställningar",
     "Custom" : "Anpassad",
-    "Server URL" : "Serveradress",
+    "Server URL" : "Server-URL",
     "Ignore SSL issues?" : "Ignorera SSL-fel?",
     "Username" : "Användarnamn",
     "Password" : "Lösenord",
